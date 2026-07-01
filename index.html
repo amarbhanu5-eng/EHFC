@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+<title>Eastern Himalayas Collective | Organic Farming &amp; Rural Livelihoods, Northeast India</title>
+<meta name="description" content="Eastern Himalayas Collective is a Section 8 organization working with farming communities in Arunachal Pradesh and Northeast India on organic farming, farmer collectives, market access, and land conservation."/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #FDFBF7; color: #2C3531; overflow-x: hidden; line-height: 1.6; }
+  :root {
+    --forest-green: #1E3F20; --deep-olive: #3D5A46; --earth-brown: #7A5C43;
+    --ivory-white: #FDFBF7; --soft-beige: #F4EFE6; --charcoal-grey: #2C3531;
+    --muted-gold: #C1442D; --text-muted: #5C6762;
+    --radius-lg: 16px; --radius-md: 8px; --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; color: var(--forest-green); font-weight: 600; }
+  a { text-decoration: none; color: inherit; transition: var(--transition); }
+  img { max-width: 100%; height: auto; display: block; }
+
+  header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(253, 251, 247, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(61, 90, 70, 0.1); transition: var(--transition); }
+  .nav-container { max-width: 1300px; margin: 0 auto; padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
+  .logo { display: flex; align-items: center; gap: 12px; }
+  .logo-img-wrap { width: 45px; height: 45px; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(61, 90, 70, 0.2); background: #fff; }
+  .logo-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+  .logo-text { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 800; color: var(--forest-green); letter-spacing: -0.3px; }
+  .nav-menu { display: flex; align-items: center; gap: 2rem; list-style: none; }
+  .nav-link { font-weight: 500; font-size: 0.95rem; color: var(--charcoal-grey); position: relative; }
+  .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--earth-brown); transition: var(--transition); }
+  .nav-link:hover::after { width: 100%; }
+  .nav-link:hover { color: var(--forest-green); }
+  .nav-cta { background: var(--forest-green); color: var(--ivory-white); padding: 0.7rem 1.5rem; border-radius: 30px; font-weight: 600; font-size: 0.9rem; box-shadow: 0 4px 15px rgba(30, 63, 32, 0.2); }
+  .nav-cta:hover { background: var(--earth-brown); transform: translateY(-2px); color: #fff; }
+  .menu-toggle { display: none; font-size: 1.5rem; color: var(--forest-green); cursor: pointer; background:none; border:none; }
+
+  .section-padding { padding: 6rem 1.5rem; max-width: 1300px; margin: 0 auto; }
+  .section-title-wrap { text-align: center; margin-bottom: 4rem; }
+  .section-subtitle { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--earth-brown); margin-bottom: 0.5rem; display: block; }
+  .section-main-title { font-size: 2.5rem; color: var(--forest-green); margin-bottom: 1rem; }
+  .section-desc { max-width: 600px; margin: 0 auto; color: var(--text-muted); font-size: 1.05rem; }
+
+  .hero-section { position: relative; min-height: 92vh; display: flex; align-items: center; background: linear-gradient(rgba(30,63,32,0.68), rgba(44,53,49,0.85)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1920') no-repeat center center/cover; padding: 8rem 1.5rem 4rem; color: var(--ivory-white); }
+  .hero-container { max-width: 1200px; margin: 0 auto; width: 100%; }
+  .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(244, 239, 230, 0.15); backdrop-filter: blur(5px); padding: 0.5rem 1.2rem; border-radius: 30px; font-size: 0.8rem; font-weight: 600; letter-spacing: 1.5px; color: var(--soft-beige); border: 1px solid rgba(255,255,255,0.15); margin-bottom: 1.5rem; }
+  .hero-title { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.15; margin-bottom: 1.3rem; max-width: 850px; font-weight: 400; color: #fff; }
+  .hero-title strong { font-weight: 700; color: var(--soft-beige); }
+  .hero-sub { font-size: 1.15rem; max-width: 620px; color: rgba(253, 251, 247, 0.88); margin-bottom: 2.5rem; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+  .btn-primary { background: var(--muted-gold); color: #fff; font-weight: 600; padding: 0.95rem 2rem; border-radius: var(--radius-md); display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 4px 20px rgba(193,68,45,0.3); border:none; cursor:pointer; font-size:0.95rem; }
+  .btn-primary:hover { background: #A83A26; transform: translateY(-3px); }
+  .btn-secondary { background: transparent; color: #fff; font-weight: 600; padding: 0.95rem 2rem; border-radius: var(--radius-md); display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(255,255,255,0.4); }
+  .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: #fff; transform: translateY(-3px); }
+
+  .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center; }
+  .about-content-left { display: flex; flex-direction: column; gap: 1.5rem; }
+  .pillar-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1rem; }
+  .pillar-card { background: var(--soft-beige); padding: 1.5rem; border-radius: var(--radius-md); border-left: 4px solid var(--deep-olive); }
+  .pillar-card h4 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+  .pillar-card p { font-size: 0.9rem; color: var(--text-muted); }
+  .about-image-right { position: relative; }
+  .main-about-img { border-radius: var(--radius-lg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); width: 100%; object-fit: cover; height: 420px; }
+  .founder-card { position: absolute; bottom: -28px; left: -20px; background: #fff; padding: 1.4rem; border-radius: var(--radius-md); box-shadow: 0 15px 30px rgba(0,0,0,0.08); max-width: 270px; border: 1px solid rgba(61,90,70,0.1); }
+  .founder-quote { font-style: italic; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.5rem; display: block; }
+  .founder-meta { font-size: 0.78rem; font-weight: 700; color: var(--forest-green); text-transform: uppercase; }
+
+  .sdg-section { background: var(--soft-beige); }
+  .sdg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.5rem; }
+  .sdg-card { background: #fff; padding: 2rem; border-radius: var(--radius-md); box-shadow: 0 4px 15px rgba(0,0,0,0.02); border: 1px solid rgba(0,0,0,0.04); transition: var(--transition); display: flex; flex-direction: column; gap: 1rem; position: relative; overflow: hidden; }
+  .sdg-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--muted-gold); }
+  .sdg-card:hover { transform: translateY(-5px); box-shadow: 0 12px 30px rgba(30,63,32,0.08); }
+  .sdg-number { font-size: 0.82rem; font-weight: 700; color: var(--earth-brown); text-transform: uppercase; }
+  .sdg-title { font-size: 1.2rem; color: var(--forest-green); }
+  .sdg-desc { font-size: 0.88rem; color: var(--text-muted); }
+
+  .programs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+  .program-card { background: #fff; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.03); border: 1px solid rgba(61,90,70,0.08); transition: var(--transition); }
+  .program-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(30,63,32,0.12); }
+  .program-img-wrap { height: 190px; overflow: hidden; background: #eee; }
+  .program-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+  .program-card:hover .program-img-wrap img { transform: scale(1.08); }
+  .program-body { padding: 1.8rem; display: flex; flex-direction: column; gap: 0.7rem; }
+  .program-icon-bar { color: var(--earth-brown); font-size: 1.2rem; }
+  .program-card-title { font-size: 1.25rem; color: var(--forest-green); }
+  .program-card-desc { font-size: 0.92rem; color: var(--text-muted); }
+
+  .impact-section { background: linear-gradient(rgba(30,63,32,0.94), rgba(30,63,32,0.94)), url('https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover; color: #fff; }
+  .impact-section .section-main-title { color: #fff; }
+  .impact-section .section-subtitle { color: #E2A088; }
+  .launch-note { max-width: 720px; margin: 0 auto; text-align: center; background: rgba(255,255,255,0.06); padding: 2.6rem; border-radius: var(--radius-lg); backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.12); }
+  .launch-note p { font-size: 1.05rem; line-height: 1.7; color: rgba(253,251,247,0.9); }
+  .launch-note .eyebrow-white { font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; color: #E2A088; font-weight: 700; margin-bottom: 1rem; display:block; }
+
+  .csr-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .csr-left { display: flex; flex-direction: column; gap: 1.4rem; }
+  .csr-features { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+  .csr-features li { display: flex; align-items: flex-start; gap: 12px; font-size: 1rem; color: var(--text-muted); }
+  .csr-features i { color: var(--deep-olive); margin-top: 4px; }
+  .csr-right { background: #fff; padding: 2.6rem; border-radius: var(--radius-lg); box-shadow: 0 15px 45px rgba(0,0,0,0.04); border: 1px solid rgba(61,90,70,0.1); text-align: center; }
+  .csr-right h3 { margin-bottom: 1rem; font-size:1.3rem; }
+  .csr-right p { font-size:0.95rem; color:var(--text-muted); margin-bottom:1.6rem; }
+
+  .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+  .gallery-item { position: relative; height: 230px; border-radius: var(--radius-md); overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
+  .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition); }
+  .gallery-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(30,63,32,0.85), transparent); display: flex; align-items: flex-end; padding: 1.4rem; opacity: 0; transition: var(--transition); }
+  .gallery-item:hover img { transform: scale(1.08); }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-text { color: #fff; font-size: 1.02rem; font-family: 'Playfair Display', serif; }
+
+  .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 4rem; }
+  .contact-info-panel { display: flex; flex-direction: column; gap: 1.8rem; }
+  .contact-card-item { display: flex; gap: 1.3rem; align-items: flex-start; }
+  .contact-card-icon { width: 46px; height: 46px; background: var(--soft-beige); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--forest-green); font-size: 1.1rem; flex-shrink: 0; }
+  .contact-card-text h4 { font-size: 1.05rem; margin-bottom: 0.25rem; }
+  .contact-card-text p { font-size: 0.92rem; color: var(--text-muted); }
+  .social-links-row { display: flex; gap: 1rem; margin-top: 0.8rem; }
+  .social-circle-btn { width: 38px; height: 38px; border-radius: 50%; background: var(--forest-green); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 0.95rem; }
+  .social-circle-btn:hover { background: var(--earth-brown); transform: translateY(-2px); }
+  .contact-form-panel { background: #fff; padding: 2.6rem; border-radius: var(--radius-lg); box-shadow: 0 15px 45px rgba(0,0,0,0.03); border: 1px solid rgba(61,90,70,0.06); }
+  .form-group-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.3rem; margin-bottom: 1.3rem; }
+  .form-control-wrap { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.3rem; }
+  .form-control-wrap label { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; color: var(--charcoal-grey); }
+  .form-input-element { padding: 0.8rem 1rem; border-radius: var(--radius-md); border: 1px solid rgba(61,90,70,0.15); background: var(--ivory-white); font-family: inherit; font-size: 0.92rem; color: var(--charcoal-grey); }
+  .form-input-element:focus { outline: none; border-color: var(--forest-green); box-shadow: 0 0 0 3px rgba(30,63,32,0.08); }
+  .form-submit-btn { width: 100%; background: var(--forest-green); color: #fff; padding: 0.95rem; border: none; border-radius: var(--radius-md); font-weight: 600; font-size: 0.98rem; cursor: pointer; }
+  .form-submit-btn:hover { background: var(--earth-brown); }
+
+  footer { background: var(--forest-green); color: rgba(253, 251, 247, 0.75); padding: 4.5rem 1.5rem 2rem; border-top: 4px solid var(--muted-gold); }
+  .footer-top-grid { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 0.8fr 1.2fr; gap: 3rem; margin-bottom: 3.5rem; }
+  .footer-brand-col { display: flex; flex-direction: column; gap: 1rem; }
+  .footer-logo-wrap { width: 55px; height: 55px; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2); background: #fff; margin-bottom: 0.4rem; }
+  .footer-logo-wrap img { width: 100%; height: 100%; object-fit: cover; }
+  .footer-logo-text { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: #fff; font-weight: 800; }
+  .footer-mission { font-size: 0.88rem; line-height: 1.6; }
+  .footer-heading { font-size: 1rem; color: #fff; font-weight: 600; margin-bottom: 1.3rem; text-transform: uppercase; letter-spacing: 0.5px; }
+  .footer-links-list { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; font-size: 0.88rem; }
+  .footer-links-list a:hover { color: var(--muted-gold); padding-left: 4px; }
+  .newsletter-desc { font-size: 0.88rem; margin-bottom: 1rem; }
+  .newsletter-form-field { display: flex; border-radius: var(--radius-md); overflow: hidden; }
+  .newsletter-input { padding: 0.7rem 1rem; border: none; background: rgba(255,255,255,0.1); color: #fff; font-family: inherit; font-size: 0.88rem; width: 100%; }
+  .newsletter-input::placeholder { color: rgba(255,255,255,0.4); }
+  .newsletter-submit { background: var(--muted-gold); color: #fff; border: none; padding: 0 1.1rem; font-weight: 600; cursor: pointer; }
+  .footer-bottom-bar { max-width: 1300px; margin: 0 auto; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.8rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.2rem; font-size: 0.82rem; }
+
+  @media(max-width: 1024px) {
+    .about-grid, .csr-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .footer-top-grid { grid-template-columns: 1fr 1fr; }
+    .founder-card { position: static; margin-top: 1.4rem; max-width: 100%; }
+  }
+  @media(max-width: 768px) {
+    .nav-menu { display: none; }
+    .menu-toggle { display: block; }
+    .section-main-title { font-size: 1.8rem; }
+    .footer-top-grid { grid-template-columns: 1fr; gap: 2.2rem; }
+    .footer-bottom-bar { flex-direction: column; text-align: center; }
+    .form-group-row { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header id="mainHeader">
+  <div class="nav-container">
+    <a class="logo" href="#">
+      <div class="logo-img-wrap"><img alt="Eastern Himalayas Collective Logo" src="logo.png"/></div>
+      <div class="logo-text">EASTERN HIMALAYAS COLLECTIVE</div>
+    </a>
+    <ul class="nav-menu">
+      <li><a class="nav-link" href="#about">About Us</a></li>
+      <li><a class="nav-link" href="#focus">What We Do</a></li>
+      <li><a class="nav-link" href="#gallery">Gallery</a></li>
+      <li><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Partner With Us</a>
+    <button class="menu-toggle" id="mobileMenuBtn"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<section class="hero-section">
+  <div class="hero-container">
+    <div class="hero-tag"><i class="fa-solid fa-seedling"></i> SOIL &middot; SUSTAINABILITY &middot; SOCIETY</div>
+    <h1 class="hero-title">Growing <strong>organic, sustainable farming</strong> across the Eastern Himalayas</h1>
+    <p class="hero-sub">A newly registered organization working with farming communities in Northeast India — through training, farmer collectives, and honest market access. We're starting with a focused pilot before we scale.</p>
+    <div class="hero-btns">
+      <a class="btn-primary" href="#focus">See Our Approach <i class="fa-solid fa-arrow-right"></i></a>
+      <a class="btn-secondary" href="#contact">Partner With Us</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-padding" id="about">
+  <div class="about-grid">
+    <div class="about-content-left">
+      <span class="section-subtitle">Who We Are</span>
+      <h2 class="section-main-title">Rooted in local knowledge, guided by sustainable practice</h2>
+      <p class="section-desc" style="margin:0; max-width:100%;">Eastern Himalayas Collective works with farming communities across Northeastern India to promote natural, organic, and sustainable farming. We combine local agricultural knowledge with scientific methods, and focus on training, farmer collectives, and market access rather than trying to do everything at once.</p>
+      <div class="pillar-cards">
+        <div class="pillar-card">
+          <h4>Our Mission</h4>
+          <p>To support farmers through education, training, and capacity building, and to strengthen farmer groups and producer collectives across the region.</p>
+        </div>
+        <div class="pillar-card">
+          <h4>Our Vision</h4>
+          <p>Farming communities in the Eastern Himalayas with strong collectives, fair market access, and healthy soil and water for the long term.</p>
+        </div>
+      </div>
+    </div>
+    <div class="about-image-right">
+      <img class="main-about-img" alt="Terraced farmland in Northeast India" src="https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?auto=format&fit=crop&q=80&w=800"/>
+      <div class="founder-card">
+        <span class="founder-quote">"We're starting with one district and one practice — so what we scale later is proven, not assumed."</span>
+        <span class="founder-meta">Founding Team</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-padding sdg-section" id="sdgs">
+  <div class="section-title-wrap">
+    <span class="section-subtitle">Global Alignment</span>
+    <h2 class="section-main-title">Working Toward the UN Sustainable Development Goals</h2>
+    <p class="section-desc">Our programs are designed with these goals in mind, as we build toward measurable impact over time.</p>
+  </div>
+  <div class="sdg-grid">
+    <div class="sdg-card"><span class="sdg-number">Goal 1</span><h3 class="sdg-title">No Poverty</h3><p class="sdg-desc">Helping smallholder farmers improve income through better practices and market access.</p></div>
+    <div class="sdg-card"><span class="sdg-number">Goal 2</span><h3 class="sdg-title">Zero Hunger</h3><p class="sdg-desc">Supporting food security through resilient, organic farming methods.</p></div>
+    <div class="sdg-card"><span class="sdg-number">Goal 8</span><h3 class="sdg-title">Decent Work</h3><p class="sdg-desc">Building sustainable livelihoods that give farming communities reason to stay and grow.</p></div>
+    <div class="sdg-card"><span class="sdg-number">Goal 12</span><h3 class="sdg-title">Responsible Consumption</h3><p class="sdg-desc">Encouraging low-input, chemical-free farming and fair local supply chains.</p></div>
+    <div class="sdg-card"><span class="sdg-number">Goal 13</span><h3 class="sdg-title">Climate Action</h3><p class="sdg-desc">Promoting farming practices that protect hill landscapes and soil health.</p></div>
+    <div class="sdg-card"><span class="sdg-number">Goal 15</span><h3 class="sdg-title">Life on Land</h3><p class="sdg-desc">Working toward soil, water, and biodiversity conservation alongside local communities.</p></div>
+  </div>
+</section>
+
+<section class="section-padding" id="focus">
+  <div class="section-title-wrap">
+    <span class="section-subtitle">What We Do</span>
+    <h2 class="section-main-title">Our Core Focus Areas</h2>
+    <p class="section-desc">Four focused areas, built around what farming communities in this region actually need.</p>
+  </div>
+  <div class="programs-grid">
+    <div class="program-card">
+      <div class="program-img-wrap"><img alt="Organic farming training" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&q=80&w=600"/></div>
+      <div class="program-body">
+        <div class="program-icon-bar"><i class="fa-solid fa-leaf"></i></div>
+        <h3 class="program-card-title">Training &amp; Awareness</h3>
+        <p class="program-card-desc">Hands-on education in organic methods, composting, and natural pest management suited to hill agriculture.</p>
+      </div>
+    </div>
+    <div class="program-card">
+      <div class="program-img-wrap"><img alt="Farmer collectives" src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&q=80&w=600"/></div>
+      <div class="program-body">
+        <div class="program-icon-bar"><i class="fa-solid fa-users-gear"></i></div>
+        <h3 class="program-card-title">Farmer Collectives</h3>
+        <p class="program-card-desc">Strengthening farmer groups and producer collectives so communities can plan and negotiate together.</p>
+      </div>
+    </div>
+    <div class="program-card">
+      <div class="program-img-wrap"><img alt="Market access for farmers" src="https://images.unsplash.com/photo-1573246123716-6b6e8f4bf1b1?auto=format&fit=crop&q=80&w=600"/></div>
+      <div class="program-body">
+        <div class="program-icon-bar"><i class="fa-solid fa-cart-shopping"></i></div>
+        <h3 class="program-card-title">Market Access &amp; Value Addition</h3>
+        <p class="program-card-desc">Connecting collectives to fairer markets and helping turn raw produce into higher-value products.</p>
+      </div>
+    </div>
+    <div class="program-card">
+      <div class="program-img-wrap"><img alt="Soil and water conservation" src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&q=80&w=600"/></div>
+      <div class="program-body">
+        <div class="program-icon-bar"><i class="fa-solid fa-water"></i></div>
+        <h3 class="program-card-title">Soil, Water &amp; Biodiversity</h3>
+        <p class="program-card-desc">Conservation practices woven into every program, so the land stays healthy for the next generation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-padding impact-section" id="impact">
+  <div class="section-title-wrap">
+    <span class="section-subtitle">Where We Are Today</span>
+    <h2 class="section-main-title">Just Getting Started</h2>
+  </div>
+  <div class="launch-note">
+    <span class="eyebrow-white">Field Note</span>
+    <p>Eastern Himalayas Collective was recently registered and is preparing to launch its first pilot program in Northeastern India. We're building this organization carefully — starting with one district, proving what works, and growing from there. Impact numbers and stories will be added here as our programs begin.</p>
+  </div>
+</section>
+
+<section class="section-padding" id="csr">
+  <div class="csr-grid">
+    <div class="csr-left">
+      <span class="section-subtitle">Corporate Social Responsibility</span>
+      <h2 class="section-main-title">Partner With Us Early</h2>
+      <p class="section-desc" style="margin:0; max-width:100%;">We're looking for CSR partners, foundations, and government programs interested in supporting organic and sustainable farming in Northeast India from the ground up. As a Section 8 organization, we're committed to transparent reporting as our programs develop.</p>
+      <ul class="csr-features">
+        <li><i class="fa-solid fa-circle-check"></i> Transparent, honest reporting as programs launch and grow</li>
+        <li><i class="fa-solid fa-circle-check"></i> Focused pilot-first approach before scaling</li>
+        <li><i class="fa-solid fa-circle-check"></i> Direct alignment with UN SDGs relevant to farming communities</li>
+      </ul>
+    </div>
+    <div class="csr-right">
+      <h3>Start a Conversation</h3>
+      <p>Whether you're exploring CSR partnership, grant funding, or a research collaboration, we'd welcome the conversation — even at this early stage.</p>
+      <a class="btn-primary" href="#contact" style="width:100%; justify-content:center;">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-padding" id="gallery">
+  <div class="section-title-wrap">
+    <span class="section-subtitle">Visual Reference</span>
+    <h2 class="section-main-title">The Landscape We Work In</h2>
+    <p class="section-desc">Reference imagery — will be replaced with real program photos as our pilot begins.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img alt="Organic farming" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&q=80&w=500"/><div class="gallery-overlay"><span class="gallery-text">Organic Farming</span></div></div>
+    <div class="gallery-item"><img alt="Farming communities" src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&q=80&w=500"/><div class="gallery-overlay"><span class="gallery-text">Rural Communities</span></div></div>
+    <div class="gallery-item"><img alt="Hill terrain" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=500"/><div class="gallery-overlay"><span class="gallery-text">Eastern Himalayan Terrain</span></div></div>
+    <div class="gallery-item"><img alt="Farm produce" src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&q=80&w=500"/><div class="gallery-overlay"><span class="gallery-text">Local Produce</span></div></div>
+  </div>
+</section>
+
+<section class="section-padding" id="contact">
+  <div class="contact-grid">
+    <div class="contact-info-panel">
+      <div>
+        <span class="section-subtitle">Get in Touch</span>
+        <h2 class="section-main-title">Contact Us</h2>
+        <p class="section-desc" style="margin:0;">Reach out for partnership conversations, questions, or to learn more about our upcoming pilot program.</p>
+      </div>
+      <div class="contact-card-item">
+        <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <div class="contact-card-text"><h4>Location</h4><p>Northeastern India</p></div>
+      </div>
+      <div class="contact-card-item">
+        <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+        <div class="contact-card-text"><h4>Email</h4><p>office.easternhimalayascollective@gmail.com</p></div>
+      </div>
+      <div>
+        <h4 style="margin-bottom:0.5rem;">Follow Us</h4>
+        <div class="social-links-row">
+          <a class="social-circle-btn" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="social-circle-btn" href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a class="social-circle-btn" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-panel">
+      <!-- Replace YOUR_FORM_ID below with your real Formspree form ID (see setup notes) -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-group-row">
+          <div class="form-control-wrap"><label>Full Name</label><input class="form-input-element" name="name" placeholder="Your name" required type="text"/></div>
+          <div class="form-control-wrap"><label>Email</label><input class="form-input-element" name="email" placeholder="you@example.com" required type="email"/></div>
+        </div>
+        <div class="form-control-wrap"><label>I'm reaching out about</label><input class="form-input-element" name="subject" placeholder="CSR partnership / Volunteering / Farmer group / Other"/></div>
+        <div class="form-control-wrap"><label>Message</label><textarea class="form-input-element" name="message" rows="5" required></textarea></div>
+        <button class="form-submit-btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top-grid">
+    <div class="footer-brand-col">
+      <div class="footer-logo-wrap"><img alt="Eastern Himalayas Collective Logo" src="logo.png"/></div>
+      <div class="footer-logo-text">EASTERN HIMALAYAS COLLECTIVE</div>
+      <p class="footer-mission">A Section 8 organization working with farming communities across Northeastern India on organic farming, farmer collectives, and market access.</p>
+    </div>
+    <div>
+      <h4 class="footer-heading">Our Focus</h4>
+      <ul class="footer-links-list">
+        <li><a href="#focus">Training &amp; Awareness</a></li>
+        <li><a href="#focus">Farmer Collectives</a></li>
+        <li><a href="#focus">Market Access</a></li>
+        <li><a href="#focus">Soil &amp; Water Conservation</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer-heading">Stay Updated</h4>
+      <p class="newsletter-desc">Get updates as our first pilot program launches.</p>
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="newsletter-form-field">
+        <input class="newsletter-input" name="email" placeholder="you@example.com" type="email" required/>
+        <button class="newsletter-submit" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom-bar">
+    <div>&copy; 2026 Eastern Himalayas Collective. All Rights Reserved.</div>
+    <div style="display:flex; gap:1.4rem;"><a href="#">Privacy</a><a href="#">Contact</a></div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const header = document.getElementById('mainHeader');
+    window.addEventListener('scroll', function() {
+      header.style.boxShadow = window.scrollY > 50 ? '0 4px 30px rgba(0,0,0,0.05)' : 'none';
+    });
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const menu = document.querySelector('.nav-menu');
+    if (menuBtn && menu) {
+      menuBtn.addEventListener('click', function() {
+        if (menu.style.display === 'flex') { menu.style.display = 'none'; }
+        else {
+          menu.style.display = 'flex';
+          menu.style.flexDirection = 'column';
+          menu.style.position = 'absolute';
+          menu.style.top = '100%';
+          menu.style.left = '0';
+          menu.style.width = '100%';
+          menu.style.background = '#FDFBF7';
+          menu.style.padding = '2rem';
+          menu.style.boxShadow = '0 10px 20px rgba(0,0,0,0.05)';
+        }
+      });
+    }
+  });
+</script>
+
+</body>
+</html>
